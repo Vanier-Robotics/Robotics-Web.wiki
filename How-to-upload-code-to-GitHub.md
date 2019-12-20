@@ -1,0 +1,3 @@
+Always, ALWAYS, upload to the dev branch. The management of the master and stable branch will be left to Ron. 
+
+When you upload a file, find the right folder to upload the file. When the have selected the location, click the upload file tab. Select the right file, enter a title (ex: main page of the website) and add a description if necessary. Never commit directly to any branch. Always create a new branch for the commit and start a pull request.  We will look at your good and push to the dev branch if it is alright.
