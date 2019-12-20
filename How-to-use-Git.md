@@ -1,4 +1,4 @@
-Git is a distribution version control system. It is a CLI (command-line-interface) tool that let us always have a working project by creating save points. These save points are called commits, and these are created by making branches from the original starting point. You can get Git by [clicking here](https://git-scm.com/)
+Git is a distribution version control system. It is a CLI (command-line-interface) tool that let us always have a working project by creating save points. These save points are called commits, and these are created by making branches from the original starting point. You can get Git by [clicking here](https://git-scm.com/).
 
 You can learn more about Git here:
 
